@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Tout ce qu'il faut prévoir à part les boîtiers</title>
+<style>
+@page{size:A4;margin:16mm 15mm 18mm 15mm}
+:root{--ink:#152033;--ink2:#4f5d72;--line:#d4dbe5;--soft:#f2f5f9;--blue:#1f4fc0;--green:#1d7a4b;--greenS:#e0f2e8;--amber:#8a5a00;--amberS:#fcefd4;--red:#9b2318;--redS:#fbe1de}
+*{box-sizing:border-box}
+body{font-family:Inter,"DejaVu Sans",sans-serif;color:var(--ink);font-size:9.2pt;line-height:1.42;margin:0}
+h1,h2,h3{font-family:"Inter Display",Inter,sans-serif;margin:0;line-height:1.15}
+h1{font-size:23pt;font-weight:800}
+h2{font-size:14.5pt;font-weight:700;margin:12pt 0 5pt;break-after:avoid}
+h3{font-size:11pt;font-weight:700;break-after:avoid}
+p{margin:0 0 5pt}
+.k{font-family:"JetBrains Mono",monospace;font-size:7.6pt;letter-spacing:1px;text-transform:uppercase;color:var(--blue);margin-bottom:3pt}
+.lead{font-size:10.3pt;color:var(--ink2);margin-top:6pt}
+.cover{border-bottom:2px solid var(--ink);padding-bottom:10pt;margin-bottom:8pt}
+.box{border:1px solid var(--line);border-radius:6pt;padding:8pt 10pt;margin:6pt 0;break-inside:avoid}
+.info{background:#e8eefc;border-color:#c7d5f5}.warn{background:var(--amberS);border-color:#efd59c}
+table{width:100%;border-collapse:collapse;font-size:7.9pt;margin:3pt 0}
+th,td{border:1px solid var(--line);padding:3pt 4pt;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600}
+tr{break-inside:avoid}
+td.q{text-align:center;white-space:nowrap;font-weight:600}
+.t{display:inline-block;font-size:6.8pt;font-weight:700;padding:0 4pt;border-radius:6pt;white-space:nowrap}
+.p1{background:var(--redS);color:var(--red)}.p2{background:var(--amberS);color:var(--amber)}.p3{background:var(--greenS);color:var(--green)}
+ul,ol{margin:2pt 0 4pt;padding-left:13pt}li{margin:1pt 0}
+.small{font-size:8pt;color:var(--ink2)}
+.check li{list-style:none;margin-left:-13pt}.check li::before{content:"☐  ";color:var(--blue)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:8pt}
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="k">FuelPrice Control · pilote AFRIQUIA · 8 décembre 2026</div>
+  <h1>Tout ce qu'il faut prévoir, à part les boîtiers</h1>
+  <p class="lead">Matériel de station, services, serveurs, personnes, accords et informations à réunir pour le pilote (2 à 3 stations) puis pour le déploiement (environ 50 stations). Le contrôleur de piste lui-même est traité dans le document « Boîtiers existants ».</p>
+  <p class="small" style="margin-top:6pt">Priorité : <span class="t p1">Avant le pilote</span> indispensable pour démarrer · <span class="t p2">Pour le pilote</span> nécessaire pendant les essais · <span class="t p3">Déploiement</span> à prévoir pour les 50 stations. Aucun prix n'est indiqué : ils sont à demander en devis.</p>
+</div>
+
+<div class="box info">
+  <h3>En résumé</h3>
+  <ul>
+    <li><b>En station</b>, autour du boîtier : routeur 4G, antenne, onduleur, protections électriques, coffret, câbles et convertisseurs.</li>
+    <li><b>Au siège</b> : un serveur dans le cloud, l'envoi de SMS ou WhatsApp, et la sécurité (certificats, clés).</li>
+    <li><b>Des personnes</b> : un développeur référent, un technicien agréé Gilbarco et Wayne, un électricien, et vous comme chef de projet.</li>
+    <li><b>Des accords écrits</b> : AFRIQUIA, distributeur des pompes, opérateur 4G, avis juridique, étude des zones à risque.</li>
+  </ul>
+</div>
+
+<h2>1. Matériel à installer dans chaque station</h2>
+<p class="small">Quantités par station équipée d'un boîtier. Une station en phase 0 (gérant qui confirme par photo) n'a besoin d'aucun de ces éléments.</p>
+<table>
+  <thead><tr><th style="width:24%">Élément</th><th style="width:34%">À quoi il sert</th><th>Caractéristiques à exiger</th><th style="width:7%">Qté</th><th style="width:11%">Priorité</th></tr></thead>
+  <tbody>
+    <tr><td><b>Routeur 4G industriel</b></td><td>Relie la station à Internet, sans passer par le réseau de la caisse.</td><td>2 cartes SIM ou secours Wi-Fi, VPN, pare-feu, gestion à distance, 0–60 °C</td><td class="q">1</td><td><span class="t p1">Avant le pilote</span></td></tr>
+    <tr><td><b>Passerelle Linux industrielle</b></td><td>Fait tourner notre logiciel : vérification, mémoire, programmation, confirmations. Inutile si le contrôleur se connecte seul au serveur.</td><td>Rail DIN, stockage permanent, chien de garde, horloge sauvegardée</td><td class="q">1</td><td><span class="t p1">Avant le pilote</span></td></tr>
+    <tr><td><b>Antenne 4G extérieure</b> + câble coaxial</td><td>Bonne réception malgré la canopée et le coffret métallique.</td><td>Antenne MIMO (2 câbles), connecteurs SMA, câble le plus court possible</td><td class="q">1</td><td><span class="t p1">Avant le pilote</span></td></tr>
+    <tr><td><b>Parafoudre d'antenne</b></td><td>Protège le routeur si la foudre frappe l'antenne.</td><td>Coaxial, relié à la terre</td><td class="q">1</td><td><span class="t p2">Pour le pilote</span></td></tr>
+    <tr><td><b>Cartes SIM data</b></td><td>Abonnement Internet de la station.</td><td>Deux opérateurs différents si possible (Orange, MTN, Moov) ; offre M2M</td><td class="q">1 à 2</td><td><span class="t p1">Avant le pilote</span></td></tr>
+    <tr><td><b>Onduleur</b></td><td>Garde le boîtier allumé pendant le passage au groupe électrogène. Sans lui, les pompes pilotées peuvent s'arrêter.</td><td>Au moins 30 minutes d'autonomie pour le coffret ; démarrage automatique au retour du courant</td><td class="q">1</td><td><span class="t p1">Avant le pilote</span></td></tr>
+    <tr><td><b>Alimentation 24 V</b></td><td>Alimente contrôleur, passerelle et routeur.</td><td>Rail DIN, au moins 50 % de marge de puissance</td><td class="q">1</td><td><span class="t p1">Avant le pilote</span></td></tr>
+    <tr><td><b>Disjoncteur dédié</b></td><td>Circuit électrique séparé de celui des moteurs des pompes.</td><td>Posé par l'électricien dans le tableau</td><td class="q">1</td><td><span class="t p1">Avant le pilote</span></td></tr>
+    <tr><td><b>Parafoudre secteur</b></td><td>Protège contre les surtensions du réseau électrique.</td><td>Type 2, rail DIN</td><td class="q">1</td><td><span class="t p1">Avant le pilote</span></td></tr>
+    <tr><td><b>Parafoudres des lignes de données</b></td><td>Protègent le boîtier sur les câbles vers les pompes et le totem.</td><td>Un par ligne sortante, adaptés RS-485 / boucle de courant</td><td class="q">2 à 3</td><td><span class="t p2">Pour le pilote</span></td></tr>
+    <tr><td><b>Convertisseur boucle de courant Gilbarco</b></td><td>Relie la liaison 2 fils des pompes Gilbarco au contrôleur.</td><td>Compatible « Gilbarco Two-Wire », souvent vendu avec le contrôleur</td><td class="q">1 si Gilbarco</td><td><span class="t p1">Avant le pilote</span></td></tr>
+    <tr><td><b>Isolateur RS-485 ou convertisseur Wayne</b></td><td>Relie les pompes Wayne au contrôleur sans risque électrique.</td><td>Selon le réglage DART de la pompe (RS-485 ou boucle de courant)</td><td class="q">1 si Wayne</td><td><span class="t p1">Avant le pilote</span></td></tr>
+    <tr><td><b>Carte de pilotage du totem</b></td><td>Remplace la carte d'un totem réglé au bâton magnétique, en gardant les chiffres LED.</td><td>Protocole documenté (RS-485 ou réseau), compatible avec le contrôleur</td><td class="q">1 si besoin</td><td><span class="t p2">Pour le pilote</span></td></tr>
+    <tr><td><b>Coffret</b></td><td>Protège l'ensemble de la poussière, de l'eau et des curieux.</td><td>Métallique, IP65, ventilé, fermé à clé, rails DIN, presse-étoupes</td><td class="q">1</td><td><span class="t p1">Avant le pilote</span></td></tr>
+    <tr><td><b>Contact d'ouverture de porte</b></td><td>Prévient le siège si quelqu'un ouvre le coffret.</td><td>Relié à une entrée de la passerelle ou du routeur</td><td class="q">1</td><td><span class="t p3">Déploiement</span></td></tr>
+    <tr><td><b>Câbles</b></td><td>Liaisons vers les pompes et le totem, cordons internes.</td><td>Paire torsadée blindée, Ethernet Cat6 extérieur, borniers, étiquettes</td><td class="q">selon site</td><td><span class="t p1">Avant le pilote</span></td></tr>
+    <tr><td><b>Gaines et raccords étanches</b></td><td>Passage des câbles jusqu'aux pompes (zone à risque).</td><td>Seulement si aucune gaine libre n'existe ; pose par l'installateur agréé</td><td class="q">selon site</td><td><span class="t p2">Pour le pilote</span></td></tr>
+  </tbody>
+</table>
+<div class="box warn">
+  <h3>Pièces de rechange</h3>
+  <p>Prévoir au moins un ensemble complet de rechange (contrôleur, passerelle, routeur, convertisseurs, alimentation) pour le pilote. Pour le déploiement, environ 10 % du parc, réparti par région, avec un technicien capable de faire l'échange.</p>
+</div>
+
+<h2>2. Au siège et dans le cloud</h2>
+<table>
+  <thead><tr><th style="width:26%">Élément</th><th style="width:40%">À quoi il sert</th><th>Remarques</th><th style="width:11%">Priorité</th></tr></thead>
+  <tbody>
+    <tr><td><b>Serveur cloud</b></td><td>Héberge l'application du siège, la base de données et le relais MQTT.</td><td>Région Europe prévue, sous réserve de conformité ; deux serveurs pour la tolérance aux pannes au déploiement</td><td><span class="t p1">Avant le pilote</span></td></tr>
+    <tr><td><b>Relais MQTT sécurisé</b></td><td>Reçoit et distribue les messages entre le siège et les boîtiers.</td><td>Service géré ou serveur dédié, avec chiffrement TLS et certificat par boîtier</td><td><span class="t p1">Avant le pilote</span></td></tr>
+    <tr><td><b>Nom de domaine et certificats</b></td><td>Adresse de l'application et liaisons chiffrées.</td><td>Certificats renouvelés automatiquement</td><td><span class="t p1">Avant le pilote</span></td></tr>
+    <tr><td><b>Coffre-fort de clés</b></td><td>Garde la clé qui signe les commandes de prix.</td><td>Service de gestion de clés du fournisseur cloud</td><td><span class="t p2">Pour le pilote</span></td></tr>
+    <tr><td><b>Sauvegardes</b></td><td>Conserver l'historique des prix et des preuves de conformité.</td><td>Sauvegarde quotidienne, copie dans une autre région</td><td><span class="t p1">Avant le pilote</span></td></tr>
+    <tr><td><b>Supervision</b></td><td>Alerte si le serveur ou un boîtier ne répond plus.</td><td>Alertes par SMS ou courriel à l'équipe</td><td><span class="t p2">Pour le pilote</span></td></tr>
+    <tr><td><b>Service SMS ou WhatsApp</b></td><td>Envoi des consignes et rappels aux gérants (phase 0), alertes au siège.</td><td>Passerelle d'un opérateur local ou WhatsApp Business ; numéro émetteur au nom du réseau</td><td><span class="t p1">Avant le pilote</span></td></tr>
+    <tr><td><b>Postes de travail</b></td><td>Saisie et validation des grilles.</td><td>Ordinateur ou tablette pour l'opérateur et le valideur</td><td><span class="t p1">Avant le pilote</span></td></tr>
+    <tr><td><b>Comptes utilisateurs</b></td><td>Chaque personne avec son compte et son rôle.</td><td>Double authentification pour valider les grilles ; à développer (aujourd'hui comptes de test)</td><td><span class="t p1">Avant le pilote</span></td></tr>
+  </tbody>
+</table>
+
+<h2>3. Développement restant</h2>
+<table>
+  <thead><tr><th style="width:30%">Travail</th><th>Pourquoi</th><th style="width:11%">Priorité</th></tr></thead>
+  <tbody>
+    <tr><td><b>Pilote du contrôleur choisi</b></td><td>Faire parler notre passerelle au contrôleur (PTS-2, PSS 5000…), à la place des pompes simulées.</td><td><span class="t p1">Avant le pilote</span></td></tr>
+    <tr><td><b>Ordre pompes puis totem</b></td><td>Le simulateur écrit encore le totem en premier ; à inverser.</td><td><span class="t p1">Avant le pilote</span></td></tr>
+    <tr><td><b>Vrais comptes et connexion sécurisée</b></td><td>Remplacer les comptes de test, ajouter la double authentification.</td><td><span class="t p1">Avant le pilote</span></td></tr>
+    <tr><td><b>Signature par clé publique</b></td><td>Une fuite de la base ne doit pas permettre d'envoyer de faux prix.</td><td><span class="t p2">Pour le pilote</span></td></tr>
+    <tr><td><b>Branchement SMS/WhatsApp et stockage des photos</b></td><td>Phase 0 réelle avec les gérants.</td><td><span class="t p1">Avant le pilote</span></td></tr>
+    <tr><td><b>Mises à jour à distance des boîtiers</b></td><td>Corriger le logiciel des 50 stations sans déplacement.</td><td><span class="t p3">Déploiement</span></td></tr>
+  </tbody>
+</table>
+
+<h2>4. Les personnes</h2>
+<div class="cols">
+  <div class="box"><h3>Développeur référent</h3><p>Relit, déploie et maintient le logiciel ; écrit le pilote du contrôleur. Même à temps partiel.</p></div>
+  <div class="box"><h3>Technicien agréé Gilbarco et Wayne</h3><p>Passe les pompes en mode piloté, les numérote, sait les remettre en mode autonome. Agent du distributeur de chaque marque (la société de maintenance actuelle n'est pas agréée).</p></div>
+  <div class="box"><h3>Électricien</h3><p>Disjoncteur dédié, terre, parafoudres, onduleur, alimentation du coffret.</p></div>
+  <div class="box"><h3>Expert en mission courte</h3><p>Quelques jours pour valider l'installation sur la première station et relire les parties critiques.</p></div>
+  <div class="box"><h3>Chef de projet (vous)</h3><p>Lien avec AFRIQUIA, les fournisseurs et les distributeurs ; suivi du pilote.</p></div>
+  <div class="box"><h3>Gérants et opérateurs</h3><p>Courte formation : utiliser le lien de confirmation (phase 0), saisir et valider une grille au siège.</p></div>
+</div>
+
+<h2>5. Accords et documents</h2>
+<ul class="check">
+  <li><b>Accord écrit d'AFRIQUIA</b> : pilote, stations choisies, interlocuteur pour les prix.</li>
+  <li><b>Accord des distributeurs Gilbarco et Wayne</b> : réglage des pompes, maintien de la garantie.</li>
+  <li><b>Étude des zones à risque</b> (ATEX) de chaque station pilote, pour placer le coffret et faire passer les câbles.</li>
+  <li><b>Avis juridique</b> : règles sur l'affichage et l'application des prix réglementés, données personnelles (ARTCI).</li>
+  <li><b>Métrologie</b> : vérifier si le passage des pompes en mode piloté doit être déclaré.</li>
+  <li><b>Contrats</b> : opérateur 4G (SIM M2M), service SMS/WhatsApp, hébergement cloud.</li>
+  <li><b>Assurance</b> : couverture du matériel installé et de l'intervention sur site.</li>
+</ul>
+
+<h2>6. Informations à réunir</h2>
+<ul class="check">
+  <li>Liste des pompes par station : marque, modèle, année (une photo de plaque par modèle et par génération).</li>
+  <li>Totems : électronique ou panneau manuel ; photo de la carte de pilotage.</li>
+  <li>Présence d'une gaine libre entre le bâtiment et les pompes.</li>
+  <li>Couverture 4G sur chaque site (opérateur, nombre de barres).</li>
+  <li>Emplacement possible du coffret, prise électrique, groupe électrogène.</li>
+  <li>Nom et numéro de téléphone de chaque gérant (phase 0).</li>
+  <li>Coordonnées des distributeurs Gilbarco et Wayne en Côte d'Ivoire.</li>
+</ul>
+
+<h2>7. Outillage pour l'installation</h2>
+<p>Ordinateur portable de terrain, convertisseur USB vers RS-485 pour les tests, multimètre, testeur de câbles réseau, outillage électrique, étiqueteuse. La télécommande ou le terminal de programmation des pompes est fourni par le technicien agréé.</p>
+
+<p class="small" style="margin-top:10pt">Les quantités sont des repères pour une station type ; elles seront ajustées après la visite de chaque site. Ce document complète « Boîtiers existants pour pompes Gilbarco et Wayne » et le dossier technique du boîtier.</p>
+</body>
+</html>

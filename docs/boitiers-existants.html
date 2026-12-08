@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Boîtiers existants pour pompes Gilbarco et Wayne</title>
+<style>
+@page{size:A4;margin:16mm 15mm 18mm 15mm}
+:root{--ink:#152033;--ink2:#4f5d72;--line:#d4dbe5;--soft:#f2f5f9;--blue:#1f4fc0;--green:#1d7a4b;--greenS:#e0f2e8;--amber:#8a5a00;--amberS:#fcefd4;--red:#9b2318;--redS:#fbe1de}
+*{box-sizing:border-box}
+body{font-family:Inter,"DejaVu Sans",sans-serif;color:var(--ink);font-size:9.2pt;line-height:1.42;margin:0}
+h1,h2,h3{font-family:"Inter Display",Inter,sans-serif;margin:0;line-height:1.15}
+h1{font-size:23pt;font-weight:800;letter-spacing:-.2px}
+h2{font-size:15pt;font-weight:700;margin:0 0 6pt;color:var(--ink)}
+h3{font-size:11.5pt;font-weight:700}
+p{margin:0 0 5pt}
+.k{font-family:"JetBrains Mono",monospace;font-size:7.6pt;letter-spacing:1px;text-transform:uppercase;color:var(--blue);margin-bottom:3pt}
+.lead{font-size:10.5pt;color:var(--ink2);margin-top:6pt}
+.cover{border-bottom:2px solid var(--ink);padding-bottom:10pt;margin-bottom:12pt}
+.meta{display:flex;gap:16pt;font-size:8.6pt;color:var(--ink2);margin-top:8pt}
+section{margin-bottom:12pt}
+.box{border:1px solid var(--line);border-radius:6pt;padding:8pt 10pt;margin:6pt 0}
+.reco{background:var(--greenS);border-color:#b9dfc9}
+.warn{background:var(--amberS);border-color:#efd59c}
+table{width:100%;border-collapse:collapse;font-size:7.9pt;margin:4pt 0 2pt}
+th,td{border:1px solid var(--line);padding:3pt 4pt;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600;font-size:8pt}
+.y{color:var(--green);font-weight:700}.n{color:var(--red);font-weight:700}.q{color:var(--amber);font-weight:700}
+.t{display:inline-block;font-size:7pt;font-weight:700;padding:0 4pt;border-radius:6pt;white-space:nowrap}
+.tv{background:var(--greenS);color:var(--green)}.tc{background:var(--amberS);color:var(--amber)}.tx{background:var(--redS);color:var(--red)}
+.card{border:1px solid var(--line);border-radius:6pt;padding:8pt 10pt;margin:0 0 8pt;break-inside:avoid}
+.card .hd{display:flex;justify-content:space-between;align-items:baseline;gap:8pt;border-bottom:1px solid var(--line);padding-bottom:4pt;margin-bottom:5pt}
+.card .who{font-size:8.4pt;color:var(--ink2)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:4pt 14pt}
+.grid div b{display:block;font-size:7.6pt;text-transform:uppercase;letter-spacing:.6px;color:var(--ink2);font-weight:600}
+ul{margin:2pt 0 4pt;padding-left:13pt}li{margin:1pt 0}
+.rank{font-family:"Inter Display";font-weight:800;color:var(--blue)}
+.src{font-size:7pt;color:var(--ink2);word-break:break-all}
+.src li{margin:.5pt 0}
+.pb{break-before:page}
+h2,h3{break-after:avoid}tr{break-inside:avoid}.keep{break-inside:avoid}
+.small{font-size:8pt;color:var(--ink2)}
+.check li{list-style:none;margin-left:-13pt}
+.check li::before{content:"☐  ";color:var(--blue)}
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="k">FuelPrice Control · pilote AFRIQUIA · 8 décembre 2026</div>
+  <h1>Les boîtiers qui existent déjà pour piloter les pompes Gilbarco et Wayne</h1>
+  <p class="lead">Contrôleurs de piste, convertisseurs et pilotage des totems capables de changer les prix à distance. Le document est fait pour choisir les modèles à demander en devis pour les pompes Gilbarco Frontier et Wayne du réseau.</p>
+  <div class="meta"><span>Fiabilité de chaque information :</span><span class="t tv">vérifié</span> source citée <span class="t tc">à confirmer</span> source secondaire ou affirmation du vendeur <span class="t tx">inconnu</span> non trouvé</div>
+</div>
+
+<section>
+  <h2>L'essentiel en une page</h2>
+  <div class="box reco">
+    <h3>Recommandation</h3>
+    <p>Demander deux devis et comparer :</p>
+    <ul>
+      <li><b>Technotrade PTS-2</b> : contrôleur multimarque. Il gère les Gilbarco et les Wayne dans le même boîtier, change les prix à distance depuis un serveur et pilote aussi certains totems. Il est déjà vendu en Afrique.</li>
+      <li><b>L'offre du distributeur Gilbarco</b> : <b>DOMS PSS 5000</b> (standard des grands réseaux) ou <b>Epsilon</b> (plus récent). Ce sont les produits du fabricant des pompes Gilbarco, qui gèrent aussi les Wayne.</li>
+    </ul>
+    <p>Notre logiciel (passerelle et application du siège) se branche sur l'un ou l'autre : seul le petit « pilote » qui parle au contrôleur change.</p>
+  </div>
+  <table>
+    <thead><tr><th>Boîtier</th><th>Gilbarco (Two-Wire)</th><th>Wayne (DART)</th><th>Totem</th><th>Prix changés à distance</th><th>Afrique</th><th>Verdict</th></tr></thead>
+    <tbody>
+      <tr><td><b>Technotrade PTS-2</b></td><td class="y">Oui <span class="t tv">vérifié</span></td><td class="y">Oui <span class="t tv">vérifié</span></td><td class="y">Oui, certains modèles</td><td class="y">Oui, depuis un serveur <span class="t tv">vérifié</span></td><td class="y">Kenya, revendeurs</td><td><b>À chiffrer en priorité</b></td></tr>
+      <tr><td><b>DOMS PSS 5000</b> (Gilbarco)</td><td class="y">Oui <span class="t tv">vérifié</span></td><td class="y">Oui <span class="t tv">vérifié</span></td><td class="y">Oui, protocoles de totem <span class="t tv">vérifié</span></td><td class="q">Via logiciel de caisse ou « Cloud Connector »</td><td class="y">Région Moyen-Orient–Afrique</td><td><b>À chiffrer en priorité</b></td></tr>
+      <tr><td><b>Epsilon</b> (Gilbarco / Invenco)</td><td class="y">Oui <span class="t tv">vérifié</span></td><td class="y">Oui <span class="t tv">vérifié</span></td><td class="q">À demander</td><td class="y">Changement local et central <span class="t tv">vérifié</span></td><td class="q">À demander</td><td>Alternative Gilbarco</td></tr>
+      <tr><td><b>Pesapal PFMS</b></td><td class="q">Probable (125+ modèles)</td><td class="q">Probable</td><td class="x">Inconnu</td><td class="y">Oui <span class="t tv">vérifié</span></td><td class="y">Afrique de l'Est</td><td>Solution complète, moins ouverte</td></tr>
+      <tr><td><b>Epump</b></td><td class="x">Liste non publiée</td><td class="x">Liste non publiée</td><td class="x">Inconnu</td><td class="y">Oui <span class="t tv">vérifié</span></td><td class="y">Afrique</td><td>À interroger</td></tr>
+      <tr><td><b>Interswitch</b> (automatisation de piste)</td><td class="x">Non publié</td><td class="x">Non publié</td><td class="x">Inconnu</td><td class="y">Oui <span class="t tv">vérifié</span></td><td class="y">Nigeria</td><td>À interroger</td></tr>
+      <tr><td><b>incust Prime FMS</b></td><td class="q">Probable (100+ marques)</td><td class="q">Probable</td><td class="x">Inconnu</td><td class="x">Non précisé</td><td class="x">Inconnu</td><td>Secondaire</td></tr>
+      <tr><td><b>STATION Forecourt Controller</b></td><td class="q">Annoncé</td><td class="q">Annoncé</td><td class="x">Inconnu</td><td class="x">Inconnu</td><td class="q">Support annoncé en Côte d'Ivoire</td><td>À interroger (local)</td></tr>
+      <tr><td><b>Verifone Commander</b></td><td class="y">Oui</td><td class="y">Oui</td><td class="x">Inconnu</td><td class="q">Via sa caisse</td><td class="n">Surtout États-Unis</td><td>Peu adapté</td></tr>
+      <tr><td><b>Postec PCC</b> (Gilbarco)</td><td class="y">Oui</td><td class="y">Oui</td><td>—</td><td>—</td><td>—</td><td class="n">Arrêté, à éviter</td></tr>
+    </tbody>
+  </table>
+  <p class="small">« Gilbarco Two-Wire » : protocole des pompes Gilbarco, sur une boucle de courant à 2 fils. « Wayne DART » : protocole des pompes Wayne, sur RS-485 ou boucle de courant selon le réglage de la pompe.</p>
+</section>
+
+<section>
+  <div class="k">Fiches détaillées</div>
+  <h2>Contrôleurs à chiffrer en priorité</h2>
+
+  <div class="card">
+    <div class="hd"><h3><span class="rank">1.</span> Technotrade PTS-2</h3><span class="who">Technotrade (Ukraine), revendeurs dans plusieurs pays d'Afrique</span></div>
+    <div class="grid">
+      <div><b>Pompes Gilbarco</b>Protocole « GILBARCO Two-Wire » (vitesse 5787 bauds), avec le convertisseur de boucle de courant « GB » du même fabricant <span class="t tv">vérifié</span></div>
+      <div><b>Pompes Wayne</b>Protocole « WAYNE Dart » (9600 bauds) <span class="t tv">vérifié</span></div>
+      <div><b>Capacité</b>4 ports pompes indépendants, chacun avec son protocole ; plus de 120 marques de pompes et 40 marques de jaugeage <span class="t tv">vérifié</span></div>
+      <div><b>Totem</b>Gère des afficheurs de prix (« price boards ») ; liste des modèles à demander <span class="t tc">à confirmer</span></div>
+      <div><b>Changement de prix à distance</b>Un serveur distant met à jour les prix du contrôleur, des pompes et des totems en temps réel <span class="t tv">vérifié</span></div>
+      <div><b>Connexion</b>Envoie ventes, niveaux de cuve et alarmes à un serveur ; JSON sur WebSocket, TLS, sans adresse IP fixe <span class="t tv">vérifié</span></div>
+      <div><b>Pompistes</b>Autorisation automatique au décroché du pistolet <span class="t tv">vérifié</span></div>
+      <div><b>Autres interfaces</b>RS-232, RS-485, Ethernet ; serveur web intégré pour la configuration <span class="t tv">vérifié</span></div>
+    </div>
+    <p style="margin-top:5pt"><b>Pour notre projet :</b> c'est le plus ouvert. Notre passerelle peut lui parler en local, ou il peut se connecter directement à notre serveur. Points à faire confirmer : la documentation complète de l'interface, le fonctionnement du clavier de prédétermination en mode piloté, l'existence d'un revendeur et d'un support à Abidjan.</p>
+  </div>
+
+  <div class="card">
+    <div class="hd"><h3><span class="rank">2.</span> DOMS PSS 5000</h3><span class="who">Gilbarco Veeder-Root (fabricant des pompes Gilbarco)</span></div>
+    <div class="grid">
+      <div><b>Pompes Gilbarco</b>« GILBARCO 2W », versions Australie, Europe, États-Unis et Changi <span class="t tv">vérifié</span></div>
+      <div><b>Pompes Wayne</b>« WAYNE DART », « WAYNE EUROPE – CL », « WAYNE DRESSER – US » <span class="t tv">vérifié</span></div>
+      <div><b>Capacité</b>78 marques et types de pompes ; plus de 100 protocoles dont IFSF <span class="t tv">vérifié</span></div>
+      <div><b>Totem</b>Protocoles de totem (« price pole ») dont Gilbarco et IFSF <span class="t tv">vérifié</span></div>
+      <div><b>Changement de prix à distance</b>Par le logiciel de caisse ou de siège relié ; application « Cloud Connector » <span class="t tc">fonctionnement à confirmer</span></div>
+      <div><b>Références</b>Plus de 80 000 installations dans plus de 75 pays <span class="t tv">vérifié</span></div>
+    </div>
+    <p style="margin-top:5pt"><b>Pour notre projet :</b> le choix le plus sûr pour la garantie des pompes Gilbarco, avec le soutien du fabricant. Souvent vendu avec un système de caisse complet, donc plus cher et moins ouvert. À demander au distributeur : l'interface que notre logiciel peut utiliser et le prix sans caisse.</p>
+  </div>
+
+  <div class="card">
+    <div class="hd"><h3><span class="rank">3.</span> Epsilon Site Controller</h3><span class="who">Gilbarco Veeder-Root et Invenco (même groupe, Vontier)</span></div>
+    <div class="grid">
+      <div><b>Pompes Gilbarco</b>« Gilbarco TwoWire » <span class="t tv">vérifié</span></div>
+      <div><b>Pompes Wayne</b>« Wayne Dart » <span class="t tv">vérifié</span></div>
+      <div><b>Capacité</b>Jusqu'à 64 pompes ; protocoles ATCL et WCL également <span class="t tv">vérifié</span></div>
+      <div><b>Changement de prix</b>Local et central ; ventes à distance par le cloud <span class="t tv">vérifié</span></div>
+    </div>
+    <p style="margin-top:5pt"><b>Pour notre projet :</b> plus récent et plus léger que le PSS 5000. À inclure dans la demande au distributeur Gilbarco.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Autres solutions trouvées</h2>
+  <div class="card">
+    <div class="hd"><h3>Pesapal PFMS</h3><span class="who">Afrique de l'Est</span></div>
+    <p>Système de gestion de stations compatible avec plus de 125 modèles de pompes, avec changement de prix à distance depuis un tableau de bord et liaisons chiffrées (SSL/TLS) <span class="t tv">vérifié</span>. C'est une solution complète (logiciel et matériel du vendeur) : notre application du siège ferait alors doublon. Utile comme point de comparaison de prix.</p>
+  </div>
+  <div class="card">
+    <div class="hd"><h3>Epump</h3><span class="who">Plateforme africaine dans le cloud</span></div>
+    <p>Changement des prix sur plusieurs pompes et plusieurs stations <span class="t tv">vérifié</span>. La liste des marques et protocoles n'est pas publiée <span class="t tx">inconnu</span>. À interroger sur Gilbarco Frontier et Wayne.</p>
+  </div>
+  <div class="card">
+    <div class="hd"><h3>Interswitch, automatisation de piste</h3><span class="who">Nigeria</span></div>
+    <p>Met en avant le changement des prix des pompes à distance <span class="t tv">vérifié</span>. Les marques et protocoles ne sont pas publiés <span class="t tx">inconnu</span>.</p>
+  </div>
+  <div class="card">
+    <div class="hd"><h3>incust Prime FMS</h3><span class="who">Contrôleur pour stations</span></div>
+    <p>Plus de 100 marques de pompes et plus de 85 protocoles de pompes et de jaugeage <span class="t tv">vérifié</span>. Le changement de prix à distance n'est pas décrit <span class="t tx">inconnu</span>.</p>
+  </div>
+  <div class="card">
+    <div class="hd"><h3>STATION Forecourt Controller</h3><span class="who">Fabricant de pompes et de systèmes de piste</span></div>
+    <p>Annonce la compatibilité avec Gilbarco, Wayne, Tatsuno et d'autres, ainsi qu'un support local au Kenya, en Tanzanie et en Côte d'Ivoire <span class="t tc">affirmation du vendeur</span>. Intéressant si le support à Abidjan est réel : à contacter.</p>
+  </div>
+  <div class="card">
+    <div class="hd"><h3>Verifone Commander</h3><span class="who">Verifone</span></div>
+    <p>Son boîtier d'interface de piste communique directement avec les pompes Wayne, Tokheim et Gilbarco <span class="t tv">vérifié</span>. C'est surtout un système de caisse du marché américain, peu adapté à notre cas.</p>
+  </div>
+  <div class="card">
+    <div class="hd"><h3>Postec PCC (Gilbarco) : à éviter</h3><span class="who">Gilbarco</span></div>
+    <p>Gérait Gilbarco et Wayne, mais sa fabrication est arrêtée depuis 2014 et le support a pris fin le 31 décembre 2023. Il est remplacé par le DOMS PSS 5000 <span class="t tv">vérifié</span>. Si des stations en ont encore un, prévoir son remplacement.</p>
+  </div>
+
+  <div class="keep"><h2 style="margin-top:10pt">Accessoires utiles</h2>
+  <table>
+    <thead><tr><th>Élément</th><th>Rôle</th><th>Modèles trouvés</th></tr></thead>
+    <tbody>
+      <tr><td><b>Convertisseur boucle de courant Gilbarco</b></td><td>Relie la boucle à 2 fils des pompes Gilbarco au port RS-485 ou RS-232 du contrôleur. C'est un pont électrique, pas un traducteur de protocole <span class="t tv">vérifié</span>.</td><td>Convertisseur « GB » Technotrade ; interface Levtech 2-Wire (1 ou 4 sorties)</td></tr>
+      <tr><td><b>Liaison Wayne</b></td><td>RS-485 direct si la pompe est réglée en DART sur RS-485, sinon convertisseur de boucle de courant <span class="t tv">vérifié</span> (manuels Helix).</td><td>Fourni par le vendeur du contrôleur</td></tr>
+      <tr><td><b>Carte de pilotage de totem</b></td><td>Remplace la carte d'un totem réglé au bâton magnétique, en gardant les chiffres LED. Interfaces courantes : RS-485, réseau, Wi-Fi, 4G, application <span class="t tv">vérifié</span>.</td><td>Fabricants de totems LED (demander la documentation du protocole)</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section style="margin-top:14pt">
+  <h2>Ce qu'il faut demander à chaque fournisseur</h2>
+  <div class="box warn">
+    <h3>Critère éliminatoire</h3>
+    <p>Les pompistes servent au litre ou au montant avec le <b>clavier de la pompe</b>. Le fournisseur doit montrer, sur une pompe Gilbarco Frontier et sur une pompe Wayne pilotées par son contrôleur, que ce clavier fonctionne comme aujourd'hui.</p>
+  </div>
+  <ul class="check">
+    <li>Liste de compatibilité écrite : modèle exact des pompes (Gilbarco Frontier, modèle Wayne relevé sur la plaque) et du totem.</li>
+    <li>Ce qui se passe si le contrôleur tombe en panne : les pompes peuvent-elles continuer à servir, et comment les remettre en mode autonome ? En combien de temps ?</li>
+    <li>Changement de prix programmé à une heure précise, relecture du prix dans chaque pompe, ordre pompes puis totem.</li>
+    <li>Interface pour notre logiciel : documentation complète, exemples, accès de test, conditions de licence.</li>
+    <li>Fonctionnement en 4G, sans adresse IP fixe, avec liaison chiffrée.</li>
+    <li>Revendeur et technicien à Abidjan, délai d'intervention, pièces de rechange sur place.</li>
+    <li>Accord du fabricant des pompes : la garantie reste-t-elle valable ? Qui fait le réglage des pompes ?</li>
+    <li>Prix unitaire, prix des convertisseurs, abonnement éventuel, délai de livraison pour 2 à 3 unités d'essai puis pour 50 stations.</li>
+    <li>Conditions de fonctionnement : température jusqu'à 50–60 °C, poussière, alimentation, consommation.</li>
+    <li>Références de réseaux déjà équipés en Afrique de l'Ouest, avec un contact.</li>
+  </ul>
+  <h2 style="margin-top:10pt">Prochaines étapes</h2>
+  <ol>
+    <li>Envoyer cette liste de questions à Technotrade (ou son revendeur) et au distributeur Gilbarco en Côte d'Ivoire.</li>
+    <li>Joindre la liste des pompes par station (marque, modèle, année) dès qu'elle est disponible.</li>
+    <li>Comparer les réponses, puis commander 2 à 3 unités d'essai du modèle retenu.</li>
+  </ol>
+  <p class="small" style="margin-top:8pt">Aucun prix n'est indiqué : aucun fournisseur ne publie ses tarifs, il faut les demander en devis. Les informations proviennent des pages et documents publics des fabricants à la date du document. Les fiches techniques complètes et les protocoles des pompes sont réservés aux partenaires des fabricants.</p>
+</section>
+
+<section>
+  <h2>Sources</h2>
+  <ul class="src">
+    <li>Technotrade PTS-2 : https://www.technotrade.ua/pts2-forecourt-controller.html</li>
+    <li>Technotrade, convertisseur Gilbarco : https://www.technotrade.ua/gilbarco-interface-converter.html</li>
+    <li>Technotrade, Afrique : https://www.technotrade.ua/pts-2-IoT-Forecourt-Controller-Unlocks-Pan-African-Growth</li>
+    <li>Technotrade, supervision à distance : https://www.technotrade.ua/remotely-control-and-monitor-petrol-stations-and-fuel-delivery-trucks</li>
+    <li>Manuel PTS (protocoles et vitesses) : https://pdfcoffee.com/pts-manual-pdf-free.html</li>
+    <li>DOMS PSS 5000 (Moyen-Orient–Afrique) : https://www.gilbarco.com/mea/products/forecourt-automation/pss-5000</li>
+    <li>DOMS PSS 5000 (Europe) : https://www.gilbarco.com/eu/products/forecourt-control/pss-5000</li>
+    <li>Brochure DOMS MEA : https://www.gilbarco.com/mea/sites/gilbarco.com.mea/files/NEW-Doms-Booklet-MEA.pdf</li>
+    <li>Epsilon : https://www.gilbarco.com/eu/our-solutions/retail-solutions/epsilon-site-controller et https://invenco.com/epsilon-station-controller</li>
+    <li>Fin de support Postec : https://www.gilbarco.com/au/sites/gilbarco.com.au/files/pdfs/EOL0006%20-%20Postec%20End%20of%20Product%20Support%20Aug%202022.pdf</li>
+    <li>Postec PCC : https://www.gilbarco.com/mea/sites/gilbarco.com.mea/files/pdfs/Postec_PCC_Forecourt_Controller.pdf</li>
+    <li>Pesapal PFMS : https://www.pesapal.com/blog/simplify-your-forecourt-management-with-the-right-solution-a-comprehensive-guide</li>
+    <li>Epump : https://www.itechguides.com/products/epump/</li>
+    <li>Interswitch : https://interswitchgroup.com/products/forecourt-automation/</li>
+    <li>incust : https://incust.com/en/?p=8181</li>
+    <li>STATION Forecourt Controller : https://www.stationdispenser.com/forecourt-controller/</li>
+    <li>Verifone Commander : https://commanderhelp.verifone.com/customer-documentation/petro-and-c-store/commander-highlights-user-guides-release-notes-and-certifications/commander-56.03/commander-56.03.02-release-notes/fuel-hardware-peripherals-supported</li>
+    <li>Levtech, interface Gilbarco 2-Wire : https://levtech.ro/product/current-loop-for-gilbarco-2-wire/</li>
+    <li>Gilbarco Frontier F170 : https://www.gilbarco.com/sea/products/pumps-and-dispensers/frontier/f170</li>
+    <li>Wayne Helix 4000/5000 (liaisons) : https://www.gysbi.gy/wp-content/uploads/2024/07/Attachment-1-WU017834-Rev-05-EN-Helix-4000-5000-Standard-EC-SHC-Installation-Operation-1.pdf</li>
+    <li>Totems LED, pilotage : https://www.royal-display.com/gas-station-price-sign/</li>
+  </ul>
+</section>
+</body>
+</html>
